@@ -1,6 +1,6 @@
 ---
 name: accessibility
- description: Use when building or reviewing a website for keyboard access, semantic structure, accessible forms, contrast, or assistive technology support.
+description: Use when building or reviewing a website for keyboard access, semantic structure, accessible forms, contrast, or assistive technology support.
 ---
 
 # Accessibility
