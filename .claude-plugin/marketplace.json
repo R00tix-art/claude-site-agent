@@ -1,0 +1,22 @@
+{
+  "name": "claude-site-agent",
+  "owner": {
+    "name": "R00tix-art"
+  },
+  "metadata": {
+    "description": "Claude Code plugin for building and checking websites from a prompt.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "site-builder",
+      "source": "./plugins/site-builder",
+      "description": "Build responsive websites from a natural-language brief and verify them in a browser.",
+      "version": "1.0.0",
+      "author": {
+        "name": "R00tix-art"
+      },
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "site-builder",
+  "description": "Build responsive websites from a natural-language brief, then inspect the result with browser tools.",
+  "version": "1.0.0",
+  "author": {
+    "name": "R00tix-art"
+  }
+}
