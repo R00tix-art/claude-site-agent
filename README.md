@@ -9,7 +9,7 @@ In Claude Code:
 ```text
 /plugin marketplace add R00tix-art/claude-site-agent
 /plugin install site-builder@claude-site-agent
-/plugin update
+/plugin update site-builder@claude-site-agent
 ```
 
 Then use:
